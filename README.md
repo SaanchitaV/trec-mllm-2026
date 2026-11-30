@@ -11,6 +11,11 @@ each LLM is represented by the discovery responses it chose to answer
 behaviour itself is a strong expertise signal), and ranking is done with
 classical retrieval over these representations.
 
+## Notebook paper
+
+Saanchita Vinodkumar Iyer. *What Aggregate Scores Hide: Fusion Failures in LLM Ranking.* TREC 2026 notebook paper, Million LLMs track. [PDF](paper/What_Aggregate_Scores_Hide_TREC2026_MLLM_notebook.pdf)
+
+
 ## Methods
 
 | Method | Idea | Family |
